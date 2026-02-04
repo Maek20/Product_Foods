@@ -14,13 +14,13 @@
             "name": "Burger Beef",
             "price": 1.99,
             "rating": 4.0,
-            "img": "https://png.pngtree.com/png-clipart/20230928/original/pngtree-tasty-beef-burger-png-image_13165623.png",
+            "img": "https://pngimg.com/d/burger_sandwich_PNG96779.png",
             "category": "Burger",
             "description": "Juicy beef burger with fresh lettuce, tomato, and special sauce."
         },
         {
             "id": 3,
-            "name": "Burger Chicken",
+            "name": "Chicken Burger",
             "price": 1.50,
             "rating": 4.5,
             "img": "https://img.pikbest.com/png-images/20250510/chicken-burger-with-lettuce-tomato-onion-and-avocado-in-sesame-bread_11707672.png!bw700",
