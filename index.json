@@ -7,7 +7,8 @@
             "rating": 4.1,
             "img": "https://pngimg.com/d/burger_sandwich_PNG4144.png",
             "category": "Burger",
-            "description": "A classic cheeseburger made with a perfectly grilled beef patty, melted cheddar cheese, fresh lettuce, juicy tomatoes, crisp pickles, and a soft, toasted bun. Served with a touch of our special sauce for a deliciously satisfying bite every time."
+            "description": "A classic cheeseburger made with a perfectly grilled beef patty, melted cheddar cheese, fresh lettuce, juicy tomatoes, crisp pickles, and a soft, toasted bun. Served with a touch of our special sauce for a deliciously satisfying bite every time.",
+            "special": false
         },
         {
             "id": 2,
@@ -16,7 +17,8 @@
             "rating": 4.0,
             "img": "https://pngimg.com/d/burger_sandwich_PNG96779.png",
             "category": "Burger",
-            "description": "Juicy and tender beef burger cooked to perfection, topped with fresh crisp lettuce, ripe tomato slices, onions, and our signature sauce. Encased in a fluffy sesame bun, it delivers a hearty and flavorful experience for burger lovers."
+            "description": "Juicy and tender beef burger cooked to perfection, topped with fresh crisp lettuce, ripe tomato slices, onions, and our signature sauce. Encased in a fluffy sesame bun, it delivers a hearty and flavorful experience for burger lovers.",
+            "special": false
         },
         {
             "id": 3,
@@ -25,7 +27,8 @@
             "rating": 4.5,
             "img": "https://img.pikbest.com/png-images/20250510/chicken-burger-with-lettuce-tomato-onion-and-avocado-in-sesame-bread_11707672.png!bw700",
             "category": "Burger",
-            "description": "Crispy golden-breaded chicken breast served on a soft bun, layered with fresh lettuce, juicy tomato slices, crunchy onions, and creamy mayonnaise. This burger is a perfect combination of crispy texture and flavorful bites."
+            "description": "Crispy golden-breaded chicken breast served on a soft bun, layered with fresh lettuce, juicy tomato slices, crunchy onions, and creamy mayonnaise. This burger is a perfect combination of crispy texture and flavorful bites.",
+            "special": true
         },
         {
             "id": 4,
@@ -34,7 +37,8 @@
             "rating": 3.99,
             "img": "https://static.vecteezy.com/system/resources/previews/053/367/264/non_2x/delicious-bacon-cheeseburger-with-lettuce-and-tomato-transparent-background-free-png.png",
             "category": "Burger",
-            "description": "Savory bacon cheeseburger featuring a grilled beef patty topped with crispy bacon, melted cheese, fresh lettuce, and juicy tomato slices. Finished with a special sauce for an irresistible combination of smoky, salty, and tangy flavors."
+            "description": "Savory bacon cheeseburger featuring a grilled beef patty topped with crispy bacon, melted cheese, fresh lettuce, and juicy tomato slices. Finished with a special sauce for an irresistible combination of smoky, salty, and tangy flavors.",
+            "special": false
         },
         {
             "id": 5,
@@ -43,7 +47,8 @@
             "rating": 4.6,
             "img": "https://pngimg.com/d/fried_chicken_PNG14100.png",
             "category": "Chicken",
-            "description": "Golden-fried chicken with a perfectly seasoned, crispy coating that locks in juicy, tender meat inside. Each piece is fried to perfection, delivering a delightful crunch with every bite and a mouthwatering aroma that will make you crave more."
+            "description": "Golden-fried chicken with a perfectly seasoned, crispy coating that locks in juicy, tender meat inside. Each piece is fried to perfection, delivering a delightful crunch with every bite and a mouthwatering aroma that will make you crave more.",
+            "special": true
         },
         {
             "id": 6,
@@ -52,7 +57,8 @@
             "rating": 4.4,
             "img": "https://pngimg.com/d/fried_chicken_PNG14102.png",
             "category": "Chicken",
-            "description": "Tender chicken breast grilled to perfection with a blend of aromatic herbs and spices. The grilling process locks in the natural juices while giving it a slightly smoky flavor, making each bite flavorful, succulent, and healthy."
+            "description": "Tender chicken breast grilled to perfection with a blend of aromatic herbs and spices. The grilling process locks in the natural juices while giving it a slightly smoky flavor, making each bite flavorful, succulent, and healthy.",
+            "special": false
         },
         {
             "id": 7,
@@ -61,7 +67,8 @@
             "rating": 4.3,
             "img": "https://img.pikbest.com/png-images/20250304/-crunchy-spicy-chicken-wings_11572429.png!sw800",
             "category": "Chicken",
-            "description": "Hot and spicy fried chicken coated in a bold, zesty seasoning that excites your taste buds. Crispy on the outside and juicy on the inside, perfect for those who enjoy a little kick with their meal."
+            "description": "Hot and spicy fried chicken coated in a bold, zesty seasoning that excites your taste buds. Crispy on the outside and juicy on the inside, perfect for those who enjoy a little kick with their meal.",
+            "special": false
         },
         {
             "id": 8,
@@ -70,7 +77,8 @@
             "rating": 4.5,
             "img": "https://static.vecteezy.com/system/resources/thumbnails/046/828/257/small/deep-fried-chicken-wings-isolated-on-transparent-background-png.png",
             "category": "Chicken",
-            "description": "Tender and succulent chicken wings, lightly fried to perfection and seasoned with a savory blend of herbs and spices. Perfect as a snack, appetizer, or shareable dish for friends and family."
+            "description": "Tender and succulent chicken wings, lightly fried to perfection and seasoned with a savory blend of herbs and spices. Perfect as a snack, appetizer, or shareable dish for friends and family.",
+            "special": false
         },
         {
             "id": 9,
@@ -79,7 +87,8 @@
             "rating": 4.2,
             "img": "https://www.pngplay.com/wp-content/uploads/9/Chicken-Nugget-PNG-Clipart-Background.png",
             "category": "Chicken",
-            "description": "Crispy golden chicken nuggets made from premium chicken breast, coated in a crunchy breading. Bite-sized and perfect for kids, quick meals, or dipping into your favorite sauces for a delicious snack."
+            "description": "Crispy golden chicken nuggets made from premium chicken breast, coated in a crunchy breading. Bite-sized and perfect for kids, quick meals, or dipping into your favorite sauces for a delicious snack.",
+            "special": false
         },
         {
             "id": 10,
@@ -88,7 +97,8 @@
             "rating": 4.4,
             "img": "https://img.pikbest.com/png-images/20250226/savory-mixed-vegetable-fried-rice-in-a-bowl-on-transparent-background-22_11558491.png!bw700",
             "category": "Rice",
-            "description": "Classic fried rice prepared with fluffy grains, fresh vegetables, and a savory seasoning blend. Each spoonful offers a delightful combination of flavors and textures, making it a satisfying side or main dish."
+            "description": "Classic fried rice prepared with fluffy grains, fresh vegetables, and a savory seasoning blend. Each spoonful offers a delightful combination of flavors and textures, making it a satisfying side or main dish.",
+            "special": false
         },
         {
             "id": 11,
@@ -97,7 +107,8 @@
             "rating": 4.5,
             "img": "https://static.vecteezy.com/system/resources/thumbnails/036/627/267/small_2x/ai-generated-delicious-chicken-and-rice-on-transparent-background-png.png",
             "category": "Rice",
-            "description": "Tender, juicy chicken served atop fragrant steamed rice, complemented by a flavorful sauce. This classic dish combines simple ingredients into a comforting and hearty meal, perfect for lunch or dinner."
+            "description": "Tender, juicy chicken served atop fragrant steamed rice, complemented by a flavorful sauce. This classic dish combines simple ingredients into a comforting and hearty meal, perfect for lunch or dinner.",
+            "special": false
         },
         {
             "id": 12,
@@ -106,7 +117,8 @@
             "rating": 4.2,
             "img": "https://img.pikbest.com/png-images/20250111/indonesian-egg-fried-rice-png-illustration-_11369669.png!sw800",
             "category": "Rice",
-            "description": "Fluffy fried rice mixed with freshly scrambled eggs, diced vegetables, and a touch of soy sauce. This flavorful dish is perfect for a quick meal that satisfies both hunger and taste buds."
+            "description": "Fluffy fried rice mixed with freshly scrambled eggs, diced vegetables, and a touch of soy sauce. This flavorful dish is perfect for a quick meal that satisfies both hunger and taste buds.",
+            "special": false
         },
         {
             "id": 13,
@@ -115,7 +127,8 @@
             "rating": 4.6,
             "img": "https://static.vecteezy.com/system/resources/previews/059/234/317/non_2x/delicious-seafood-paella-with-shrimp-mussels-rice-and-fresh-vegetables-served-in-bowl-png.png",
             "category": "Rice",
-            "description": "Fried rice cooked with a delightful mix of fresh seafood including shrimp, squid, and mussels, seasoned with aromatic herbs and spices. Every bite is a taste of the ocean combined with perfectly cooked rice."
+            "description": "Fried rice cooked with a delightful mix of fresh seafood including shrimp, squid, and mussels, seasoned with aromatic herbs and spices. Every bite is a taste of the ocean combined with perfectly cooked rice.",
+            "special": true
         },
         {
             "id": 14,
@@ -124,7 +137,8 @@
             "rating": 4.3,
             "img": "https://static.vecteezy.com/system/resources/previews/059/044/507/non_2x/a-plate-of-beef-rice-and-vegetables-free-png.png",
             "category": "Rice",
-            "description": "Tender slices of beef sautéed with fresh vegetables and served over fluffy steamed rice. A wholesome and filling dish packed with flavor, ideal for a quick yet satisfying meal."
+            "description": "Tender slices of beef sautéed with fresh vegetables and served over fluffy steamed rice. A wholesome and filling dish packed with flavor, ideal for a quick yet satisfying meal.",
+            "special": false
         },
         {
             "id": 15,
@@ -133,7 +147,8 @@
             "rating": 4.7,
             "img": "https://img.pikbest.com/origin/09/18/96/599pIkbEsTW5g.png!w700wp",
             "category": "Pizza",
-            "description": "Classic pepperoni pizza with a golden, crispy crust, topped with generous slices of pepperoni, melted mozzarella cheese, and a rich tomato sauce. Each bite delivers a perfect balance of savory, cheesy, and slightly spicy flavors."
+            "description": "Classic pepperoni pizza with a golden, crispy crust, topped with generous slices of pepperoni, melted mozzarella cheese, and a rich tomato sauce. Each bite delivers a perfect balance of savory, cheesy, and slightly spicy flavors.",
+            "special": false
         },
         {
             "id": 16,
@@ -142,7 +157,8 @@
             "rating": 4.5,
             "img": "https://www.pngplay.com/wp-content/uploads/2/Cheese-Pizza-Free-PNG.png",
             "category": "Pizza",
-            "description": "Simple yet delicious cheese pizza made with a perfectly baked crust, gooey melted cheese, and a flavorful tomato base. This classic pizza is perfect for cheese lovers seeking a comforting and satisfying slice."
+            "description": "Simple yet delicious cheese pizza made with a perfectly baked crust, gooey melted cheese, and a flavorful tomato base. This classic pizza is perfect for cheese lovers seeking a comforting and satisfying slice.",
+            "special": false
         },
         {
             "id": 17,
@@ -151,7 +167,8 @@
             "rating": 4.6,
             "img": "https://static.vecteezy.com/system/resources/previews/058/323/347/non_2x/delicious-bbq-chicken-pizza-isolated-on-transparent-background-png.png",
             "category": "Pizza",
-            "description": "BBQ chicken pizza featuring tender grilled chicken pieces, tangy barbecue sauce, fresh vegetables, and melted mozzarella on a perfectly baked crust. A smoky and savory delight that will please any pizza lover."
+            "description": "BBQ chicken pizza featuring tender grilled chicken pieces, tangy barbecue sauce, fresh vegetables, and melted mozzarella on a perfectly baked crust. A smoky and savory delight that will please any pizza lover.",
+            "special": false
         },
         {
             "id": 18,
@@ -160,7 +177,8 @@
             "rating": 4.3,
             "img": "https://getngopizzaandwings.com/wp-content/uploads/2023/09/sweet-n-spicy.png",
             "category": "Pizza",
-            "description": "A colorful vegetable pizza loaded with fresh bell peppers, onions, mushrooms, tomatoes, and melted cheese. Served on a soft yet crisp crust, this pizza is a wholesome, flavorful option for veggie lovers."
+            "description": "A colorful vegetable pizza loaded with fresh bell peppers, onions, mushrooms, tomatoes, and melted cheese. Served on a soft yet crisp crust, this pizza is a wholesome, flavorful option for veggie lovers.",
+            "special": false
         },
         {
             "id": 19,
@@ -169,7 +187,8 @@
             "rating": 4.8,
             "img": "https://image.similarpng.com/file/similarpng/original-picture/2022/02/Seafood-pizza-isolated-on-transparent-background-PNG.png",
             "category": "Pizza",
-            "description": "A luxurious pizza topped with fresh shrimp, squid, and melted cheese on a golden crust, finished with a flavorful tomato base. Every bite bursts with rich seafood flavor, perfect for those craving something special."
+            "description": "A luxurious pizza topped with fresh shrimp, squid, and melted cheese on a golden crust, finished with a flavorful tomato base. Every bite bursts with rich seafood flavor, perfect for those craving something special.",
+            "special": true
         },
         {
             "id": 20,
@@ -178,7 +197,8 @@
             "rating": 4.8,
             "img": "https://static.vecteezy.com/system/resources/thumbnails/035/675/762/small/ai-generated-salmon-sushi-free-png.png",
             "category": "Sushi",
-            "description": "Fresh salmon sushi served with perfectly seasoned sushi rice, delicately sliced salmon, and a touch of wasabi. Each piece offers a harmonious blend of flavors and textures, ideal for sushi enthusiasts."
+            "description": "Fresh salmon sushi served with perfectly seasoned sushi rice, delicately sliced salmon, and a touch of wasabi. Each piece offers a harmonious blend of flavors and textures, ideal for sushi enthusiasts.",
+            "special": false
         },
         {
             "id": 21,
@@ -187,7 +207,8 @@
             "rating": 4.7,
             "img": "https://pngimg.com/d/sushi_PNG9204.png",
             "category": "Sushi",
-            "description": "Delicate tuna sushi with soft, vinegared rice and fresh tuna slices. Perfectly balanced in flavor, this sushi delivers a melt-in-your-mouth experience for anyone who loves fine, fresh seafood."
+            "description": "Delicate tuna sushi with soft, vinegared rice and fresh tuna slices. Perfectly balanced in flavor, this sushi delivers a melt-in-your-mouth experience for anyone who loves fine, fresh seafood.",
+            "special": false
         },
         {
             "id": 22,
@@ -196,7 +217,8 @@
             "rating": 4.6,
             "img": "https://static.vecteezy.com/system/resources/previews/051/145/320/non_2x/deliciously-crispy-shrimp-sushi-rolls-cut-in-half-with-a-golden-batter-coating-highlighting-fresh-ingredients-and-intricate-preparation-png.png",
             "category": "Sushi",
-            "description": "Juicy shrimp sushi served over seasoned rice, garnished with a light brush of sauce. Crispy on the outside yet tender inside, every bite is a burst of fresh and satisfying flavors."
+            "description": "Juicy shrimp sushi served over seasoned rice, garnished with a light brush of sauce. Crispy on the outside yet tender inside, every bite is a burst of fresh and satisfying flavors.",
+            "special": false
         },
         {
             "id": 23,
@@ -205,7 +227,8 @@
             "rating": 4.4,
             "img": "https://static.vecteezy.com/system/resources/previews/056/566/240/non_2x/tobiko-sushi-roll-with-cream-cheese-and-cucumber-on-transparent-background-png.png",
             "category": "Sushi",
-            "description": "Soft egg sushi with a sweet-savory flavor, paired with fluffy rice and a touch of seaweed. Light yet satisfying, this sushi is perfect for those seeking a gentle, flavorful bite."
+            "description": "Soft egg sushi with a sweet-savory flavor, paired with fluffy rice and a touch of seaweed. Light yet satisfying, this sushi is perfect for those seeking a gentle, flavorful bite.",
+            "special": false
         },
         {
             "id": 24,
@@ -214,7 +237,8 @@
             "rating": 4.9,
             "img": "https://freepngimg.com/download/sushi/23293-2-sushi-hd.png",
             "category": "Sushi",
-            "description": "A delectable assortment of sushi including salmon, tuna, shrimp, and egg, served with seasoned rice and fresh nori. Perfect for sushi lovers who want to enjoy a variety of textures and flavors in a single meal."
+            "description": "A delectable assortment of sushi including salmon, tuna, shrimp, and egg, served with seasoned rice and fresh nori. Perfect for sushi lovers who want to enjoy a variety of textures and flavors in a single meal.",
+            "special": true
         },
         {
             "id": 25,
@@ -223,7 +247,8 @@
             "rating": 4.5,
             "img": "https://static.vecteezy.com/system/resources/thumbnails/043/345/503/small/delightful-mocha-on-transparent-background-png.png",
             "category": "Drink",
-            "description": "Rich and creamy mocha coffee made with high-quality espresso, steamed milk, and smooth chocolate syrup. The perfect blend of coffee and chocolate for a comforting and indulgent drink experience."
+            "description": "Rich and creamy mocha coffee made with high-quality espresso, steamed milk, and smooth chocolate syrup. The perfect blend of coffee and chocolate for a comforting and indulgent drink experience.",
+            "special": false
         },
         {
             "id": 26,
@@ -232,7 +257,8 @@
             "rating": 4.4,
             "img": "https://static.vecteezy.com/system/resources/thumbnails/069/294/288/small_2x/delicious-latte-coffee-with-art-isolated-on-transparent-background-png.png",
             "category": "Drink",
-            "description": "Smooth and velvety latte made with steamed milk and rich espresso. A light layer of foam on top makes every sip creamy and soothing, ideal for a relaxing coffee break."
+            "description": "Smooth and velvety latte made with steamed milk and rich espresso. A light layer of foam on top makes every sip creamy and soothing, ideal for a relaxing coffee break.",
+            "special": false
         },
         {
             "id": 27,
@@ -241,7 +267,8 @@
             "rating": 4.6,
             "img": "https://static.vecteezy.com/system/resources/previews/048/723/551/non_2x/cappuccino-coffee-cup-with-latte-art-isolated-on-transparent-background-free-png.png",
             "category": "Drink",
-            "description": "Classic cappuccino with equal parts espresso, steamed milk, and foam. Smooth, aromatic, and perfectly balanced, this coffee delivers a rich flavor with a creamy finish."
+            "description": "Classic cappuccino with equal parts espresso, steamed milk, and foam. Smooth, aromatic, and perfectly balanced, this coffee delivers a rich flavor with a creamy finish.",
+            "special": true
         },
         {
             "id": 28,
@@ -250,7 +277,8 @@
             "rating": 4.3,
             "img": "https://pngimg.com/d/juice_PNG7156.png",
             "category": "Drink",
-            "description": "Freshly squeezed orange juice bursting with natural sweetness and tanginess. Packed with vitamins, this refreshing drink is perfect for breakfast or as a revitalizing beverage anytime."
+            "description": "Freshly squeezed orange juice bursting with natural sweetness and tanginess. Packed with vitamins, this refreshing drink is perfect for breakfast or as a revitalizing beverage anytime.",
+            "special": false
         },
         {
             "id": 29,
@@ -259,7 +287,8 @@
             "rating": 4.2,
             "img": "https://www.pngall.com/wp-content/uploads/13/Iced-Tea-PNG-HD-Image.png",
             "category": "Drink",
-            "description": "Cool and refreshing iced tea with a lightly sweetened flavor and aromatic tea notes. Served chilled with ice, it's the perfect drink to quench your thirst on a warm day."
+            "description": "Cool and refreshing iced tea with a lightly sweetened flavor and aromatic tea notes. Served chilled with ice, it's the perfect drink to quench your thirst on a warm day.",
+            "special": false
         },
         {
             "id": 30,
@@ -268,7 +297,8 @@
             "rating": 4.8,
             "img": "https://img.pikbest.com/png-images/20240626/chocolate-cake-with-strawberry-_10638255.png!w700wp",
             "category": "Cake",
-            "description": "Decadent chocolate cake made with rich cocoa, layered with creamy chocolate frosting. Moist, fluffy, and indulgent, this cake is perfect for dessert lovers seeking a luxurious treat."
+            "description": "Decadent chocolate cake made with rich cocoa, layered with creamy chocolate frosting. Moist, fluffy, and indulgent, this cake is perfect for dessert lovers seeking a luxurious treat.",
+            "special": false
         },
         {
             "id": 31,
@@ -277,7 +307,8 @@
             "rating": 4.7,
             "img": "https://static.vecteezy.com/system/resources/previews/051/989/702/non_2x/tasty-strawberry-cake-free-png.png",
             "category": "Cake",
-            "description": "Fluffy sponge cake layered with fresh strawberries and whipped cream. Light, sweet, and fruity, this cake is a delightful choice for celebrations or casual treats."
+            "description": "Fluffy sponge cake layered with fresh strawberries and whipped cream. Light, sweet, and fruity, this cake is a delightful choice for celebrations or casual treats.",
+            "special": false
         },
         {
             "id": 32,
@@ -286,7 +317,8 @@
             "rating": 4.9,
             "img": "https://www.pngall.com/wp-content/uploads/5/Cheesecake-PNG-Pic.png",
             "category": "Cake",
-            "description": "Creamy cheesecake with a buttery biscuit base, topped with a smooth cream cheese layer. Rich yet delicate, each bite melts in your mouth and leaves a perfectly sweet finish."
+            "description": "Creamy cheesecake with a buttery biscuit base, topped with a smooth cream cheese layer. Rich yet delicate, each bite melts in your mouth and leaves a perfectly sweet finish.",
+            "special": true
         },
         {
             "id": 33,
@@ -295,7 +327,8 @@
             "rating": 4.6,
             "img": "https://img.pikbest.com/png-images/20241027/vanilla-cake-slice-isolated-on-transparent-or-white-background-png_11012226.png!sw800",
             "category": "Cake",
-            "description": "Soft vanilla sponge cake layered with smooth cream frosting. Light, aromatic, and subtly sweet, this cake is perfect for any occasion or as a simple indulgence."
+            "description": "Soft vanilla sponge cake layered with smooth cream frosting. Light, aromatic, and subtly sweet, this cake is perfect for any occasion or as a simple indulgence.",
+            "special": false
         },
         {
             "id": 34,
@@ -304,7 +337,8 @@
             "rating": 4.8,
             "img": "https://image.similarpng.com/file/similarpng/original-picture/2022/02/Red-velvet-cake-isolated-on-transparent-background-PNG.png",
             "category": "Cake",
-            "description": "Classic red velvet cake with a soft, moist texture, layered with rich cream cheese frosting. Visually stunning and delightfully flavorful, it's perfect for celebrations or special treats."
+            "description": "Classic red velvet cake with a soft, moist texture, layered with rich cream cheese frosting. Visually stunning and delightfully flavorful, it's perfect for celebrations or special treats.",
+            "special": false
         }
     ]
 }
